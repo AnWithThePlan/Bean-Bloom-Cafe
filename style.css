@@ -82,7 +82,7 @@ h1, h2 {
 
 .main-nav a {
     color: #625f55;
-    font-size: .82rem;
+    font-size: 1rem;
     font-weight: 600;
     transition: color .2s;
 }
